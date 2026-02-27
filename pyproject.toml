@@ -1,5 +1,5 @@
 [project]
-name = "mcp-outlook"
+name = "iflow-mcp_sofias-ai-mcp-outlook"
 version = "0.1.16"
 description = "MCP Server to integrate with outlook"
 readme = "README.md"

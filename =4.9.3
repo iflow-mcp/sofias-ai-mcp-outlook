@@ -1,0 +1,48 @@
+Looking in indexes: https://mirrors.aliyun.com/pypi/simple/
+Requirement already satisfied: mcp in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (1.26.0)
+Collecting office365-rest-python-client
+  Downloading https://mirrors.aliyun.com/pypi/packages/3a/a4/611155711f8af347875c15b8b83f5fd9e978bd4de45f90085b9a583b684d/Office365_REST_Python_Client-2.6.2-py3-none-any.whl (1.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 30.1 MB/s  0:00:00
+Requirement already satisfied: python-dotenv in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (1.2.1)
+Requirement already satisfied: requests in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (2.32.5)
+Collecting html2text
+  Downloading https://mirrors.aliyun.com/pypi/packages/1d/84/1a0f9555fd5f2b1c924ff932d99b40a0f8a6b12f6dd625e2a47f415b00ea/html2text-2025.4.15-py3-none-any.whl (34 kB)
+Requirement already satisfied: beautifulsoup4 in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (4.14.3)
+Collecting inscriptis
+  Downloading https://mirrors.aliyun.com/pypi/packages/99/15/4ac989bf4019271fa688d9f95c7b01088958306b4fdc6929f9fa042a6e81/inscriptis-2.7.1-py3-none-any.whl (45 kB)
+Requirement already satisfied: lxml in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (6.0.2)
+Requirement already satisfied: anyio>=4.5 in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from mcp) (4.12.1)
+Requirement already satisfied: httpx-sse>=0.4 in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from mcp) (0.4.3)
+Requirement already satisfied: httpx>=0.27.1 in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from mcp) (0.28.1)
+Requirement already satisfied: jsonschema>=4.20.0 in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from mcp) (4.26.0)
+Requirement already satisfied: pydantic-settings>=2.5.2 in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from mcp) (2.13.1)
+Requirement already satisfied: pydantic<3.0.0,>=2.11.0 in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from mcp) (2.12.5)
+Requirement already satisfied: pyjwt>=2.10.1 in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from pyjwt[crypto]>=2.10.1->mcp) (2.11.0)
+Requirement already satisfied: python-multipart>=0.0.9 in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from mcp) (0.0.22)
+Requirement already satisfied: sse-starlette>=1.6.1 in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from mcp) (3.2.0)
+Requirement already satisfied: starlette>=0.27 in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from mcp) (0.52.1)
+Requirement already satisfied: typing-extensions>=4.9.0 in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from mcp) (4.15.0)
+Requirement already satisfied: typing-inspection>=0.4.1 in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from mcp) (0.4.2)
+Requirement already satisfied: uvicorn>=0.31.1 in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from mcp) (0.41.0)
+Requirement already satisfied: annotated-types>=0.6.0 in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from pydantic<3.0.0,>=2.11.0->mcp) (0.7.0)
+Requirement already satisfied: pydantic-core==2.41.5 in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from pydantic<3.0.0,>=2.11.0->mcp) (2.41.5)
+Requirement already satisfied: msal in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from office365-rest-python-client) (1.35.0)
+Requirement already satisfied: pytz in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from office365-rest-python-client) (2025.2)
+Requirement already satisfied: charset_normalizer<4,>=2 in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from requests) (3.4.4)
+Requirement already satisfied: idna<4,>=2.5 in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from requests) (3.11)
+Requirement already satisfied: urllib3<3,>=1.21.1 in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from requests) (2.6.3)
+Requirement already satisfied: certifi>=2017.4.17 in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from requests) (2026.2.25)
+Requirement already satisfied: soupsieve>=1.6.1 in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from beautifulsoup4) (2.8.3)
+Requirement already satisfied: httpcore==1.* in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from httpx>=0.27.1->mcp) (1.0.9)
+Requirement already satisfied: h11>=0.16 in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from httpcore==1.*->httpx>=0.27.1->mcp) (0.16.0)
+Requirement already satisfied: attrs>=22.2.0 in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from jsonschema>=4.20.0->mcp) (25.4.0)
+Requirement already satisfied: jsonschema-specifications>=2023.03.6 in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from jsonschema>=4.20.0->mcp) (2025.9.1)
+Requirement already satisfied: referencing>=0.28.4 in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from jsonschema>=4.20.0->mcp) (0.36.2)
+Requirement already satisfied: rpds-py>=0.25.0 in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from jsonschema>=4.20.0->mcp) (0.30.0)
+Requirement already satisfied: cryptography>=3.4.0 in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from pyjwt[crypto]>=2.10.1->mcp) (46.0.5)
+Requirement already satisfied: cffi>=2.0.0 in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from cryptography>=3.4.0->pyjwt[crypto]>=2.10.1->mcp) (2.0.0)
+Requirement already satisfied: pycparser in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from cffi>=2.0.0->cryptography>=3.4.0->pyjwt[crypto]>=2.10.1->mcp) (3.0)
+Requirement already satisfied: click>=7.0 in /app/auto-mcp-upload/.venv/lib/python3.11/site-packages (from uvicorn>=0.31.1->mcp) (8.3.1)
+Installing collected packages: html2text, inscriptis, office365-rest-python-client
+
+Successfully installed html2text-2025.4.15 inscriptis-2.7.1 office365-rest-python-client-2.6.2
